@@ -1,4 +1,4 @@
->There is high chance that you've gotten here by decrypting simple encoded string. Congratz!
+**There is high chance that you've gotten here by decrypting simple encoded string. Congratz!**
 
 So you might be interested why this project was even created. 
 The reason is very simple and is the same as projects like 
