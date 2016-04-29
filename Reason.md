@@ -4,6 +4,7 @@ So you might be interested why this project was even created.
 The reason is very simple and is the same as projects like 
 
 * https://github.com/EnterpriseQualityCoding/FizzBuzzEnterpriseEdition 
+* https://github.com/przeor/awesome-falcorjs/
 * https://github.com/sindresorhus/awesome and all the other `awesome-*`@github
 * all the https://github.com/stevemao/left-pad/pulls and theirs `js-perf`s
 * https://github.com/getify/You-Dont-Know-JS
