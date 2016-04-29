@@ -6,8 +6,9 @@ The reason is very simple and is the same as projects like
 * https://github.com/EnterpriseQualityCoding/FizzBuzzEnterpriseEdition 
 * https://github.com/sindresorhus/awesome and all the other `awesome-*`@github
 * all the https://github.com/stevemao/left-pad/pulls and theirs `js-perf`s
+* https://github.com/getify/You-Dont-Know-JS
 
 are wonderful. 
 
 Projects like those are the best way to aggregate knowledge and exchange tricky ways of solving problems. 
-The main reason for this project is to create some kind of a set of tricks, which are useless at production, because they are hard to be understood..., but are perfect for developing mind-consciousness.
+The main reason for this project is to create some kind of a set of tricks, which are useless at production, because they are hard to be understood..., but are perfect for developing language-consciousness, in this case JavaScript.
