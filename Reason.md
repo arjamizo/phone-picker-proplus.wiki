@@ -8,6 +8,7 @@ The reason is very simple and is the same as projects like
 * https://github.com/sindresorhus/awesome and all the other `awesome-*`@github
 * all the https://github.com/stevemao/left-pad/pulls and theirs `js-perf`s
 * https://github.com/getify/You-Dont-Know-JS
+* https://github.com/btnwtn/react-real-math (added 3 Nov 2016)
 
 are wonderful. 
 
